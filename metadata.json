@@ -1,0 +1,6 @@
+{
+  "name": "Stride",
+  "description": "Offline goal and daily habit tracker with streaks, daily progress charts, deadline reminders, and dark mode.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
